@@ -1,2 +1,3 @@
 exercise 10 com3
 exercise 16 push
+exercise 17 conflict
